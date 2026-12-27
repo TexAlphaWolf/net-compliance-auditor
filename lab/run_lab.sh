@@ -15,8 +15,10 @@ for _ in $(seq 1 20); do
     sleep 0.3
 done
 
-echo "== collecting the running-config over SSH =="
-netdrift collect 127.0.0.1 --user netops --password 'LabPass123!' \
+echo "== collecting the running-config over SSH (host key verified) =="
+# Record the device's host key out of band, then collect with that key trusted (no blind auto-add).
+ssh-keyscan -t rsa,ecdsa,ed25519 127.0.0.1 > /tmp/known_hosts 2>/dev/null
+netdrift collect 127.0.0.1 --user netops --password 'LabPass123!' --known-hosts /tmp/known_hosts \
     --device edge-lab --command "show running-config" --out "$OUT/edge-lab.conf"
 
 echo "== checking it against the policy =="

@@ -89,6 +89,7 @@ def cmd_collect(args: argparse.Namespace) -> int:
         args.user,
         password=args.password,
         key_filename=args.key,
+        known_hosts=args.known_hosts,
         port=args.port,
         command=args.command,
     )
@@ -155,6 +156,7 @@ def build_parser() -> argparse.ArgumentParser:
     col.add_argument("--user", required=True, help="SSH username")
     col.add_argument("--password", help="SSH password")
     col.add_argument("--key", help="SSH private key file")
+    col.add_argument("--known-hosts", help="known_hosts file to verify the device's host key against")
     col.add_argument("--port", type=int, default=22)
     col.add_argument("--command", default="show running-config", help="command that prints the config")
     col.add_argument("--device", help="device name (default: the host)")

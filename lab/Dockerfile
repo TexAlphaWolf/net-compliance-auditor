@@ -3,7 +3,7 @@
 FROM python:3.13-slim
 
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends openssh-server git \
+    && apt-get install -y --no-install-recommends openssh-server openssh-client git \
     && rm -rf /var/lib/apt/lists/* \
     && mkdir -p /run/sshd /etc/netdevice
 
