@@ -1,0 +1,138 @@
+{
+  "ndc001-pos": {
+    "rule": "NDC001",
+    "expect": true
+  },
+  "ndc001-neg": {
+    "rule": "NDC001",
+    "expect": false
+  },
+  "ndc002-pos": {
+    "rule": "NDC002",
+    "expect": true
+  },
+  "ndc002-neg": {
+    "rule": "NDC002",
+    "expect": false
+  },
+  "ndc003-pos": {
+    "rule": "NDC003",
+    "expect": true
+  },
+  "ndc003-neg": {
+    "rule": "NDC003",
+    "expect": false
+  },
+  "ndc004-pos": {
+    "rule": "NDC004",
+    "expect": true
+  },
+  "ndc004-neg": {
+    "rule": "NDC004",
+    "expect": false
+  },
+  "ndc005-pos": {
+    "rule": "NDC005",
+    "expect": true
+  },
+  "ndc005-neg": {
+    "rule": "NDC005",
+    "expect": false
+  },
+  "ndc006-pos": {
+    "rule": "NDC006",
+    "expect": true
+  },
+  "ndc006-neg": {
+    "rule": "NDC006",
+    "expect": false
+  },
+  "ndc007-pos": {
+    "rule": "NDC007",
+    "expect": true
+  },
+  "ndc007-neg": {
+    "rule": "NDC007",
+    "expect": false
+  },
+  "ndc008-pos": {
+    "rule": "NDC008",
+    "expect": true
+  },
+  "ndc008-neg": {
+    "rule": "NDC008",
+    "expect": false
+  },
+  "ndc009-pos": {
+    "rule": "NDC009",
+    "expect": true
+  },
+  "ndc009-neg": {
+    "rule": "NDC009",
+    "expect": false
+  },
+  "ndc010-pos": {
+    "rule": "NDC010",
+    "expect": true
+  },
+  "ndc010-neg": {
+    "rule": "NDC010",
+    "expect": false
+  },
+  "ndj001-pos": {
+    "rule": "NDJ001",
+    "expect": true
+  },
+  "ndj001-neg": {
+    "rule": "NDJ001",
+    "expect": false
+  },
+  "ndj002-pos": {
+    "rule": "NDJ002",
+    "expect": true
+  },
+  "ndj002-neg": {
+    "rule": "NDJ002",
+    "expect": false
+  },
+  "ndj003-pos": {
+    "rule": "NDJ003",
+    "expect": true
+  },
+  "ndj003-neg": {
+    "rule": "NDJ003",
+    "expect": false
+  },
+  "ndj004-pos": {
+    "rule": "NDJ004",
+    "expect": true
+  },
+  "ndj004-neg": {
+    "rule": "NDJ004",
+    "expect": false
+  },
+  "ndm001-pos": {
+    "rule": "NDM001",
+    "expect": true
+  },
+  "ndm001-neg": {
+    "rule": "NDM001",
+    "expect": false
+  },
+  "ndm002-pos": {
+    "rule": "NDM002",
+    "expect": true
+  },
+  "ndm002-neg": {
+    "rule": "NDM002",
+    "expect": false
+  },
+  "ndm003-pos": {
+    "rule": "NDM003",
+    "expect": true
+  },
+  "ndm003-neg": {
+    "rule": "NDM003",
+    "expect": false
+  }
+}

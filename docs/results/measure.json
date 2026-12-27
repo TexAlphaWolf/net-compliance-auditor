@@ -1,0 +1,250 @@
+{
+  "netdrift": "1.0.0",
+  "rules": {
+    "total": 17,
+    "by_vendor": {
+      "arista-eos": 4,
+      "cisco-ios": 10,
+      "juniper": 4,
+      "mikrotik": 3
+    }
+  },
+  "samples": {
+    "devices": 7,
+    "issues": 10,
+    "detected": 10,
+    "false_positives": 0,
+    "missed": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "proven_rules": [
+      "NDC001",
+      "NDC002",
+      "NDC003",
+      "NDC009",
+      "NDC010",
+      "NDJ001",
+      "NDJ003",
+      "NDM001",
+      "NDM002"
+    ],
+    "by_device": [
+      {
+        "device": "core-sw01",
+        "vendor": "cisco-ios",
+        "issues": 4,
+        "detected": 4,
+        "false_positives": 0,
+        "missed": 0
+      },
+      {
+        "device": "core-sw02",
+        "vendor": "cisco-ios",
+        "issues": 0,
+        "detected": 0,
+        "false_positives": 0,
+        "missed": 0
+      },
+      {
+        "device": "dist-rtr01",
+        "vendor": "arista-eos",
+        "issues": 2,
+        "detected": 2,
+        "false_positives": 0,
+        "missed": 0
+      },
+      {
+        "device": "dist-rtr02",
+        "vendor": "arista-eos",
+        "issues": 0,
+        "detected": 0,
+        "false_positives": 0,
+        "missed": 0
+      },
+      {
+        "device": "edge-fw01",
+        "vendor": "juniper",
+        "issues": 2,
+        "detected": 2,
+        "false_positives": 0,
+        "missed": 0
+      },
+      {
+        "device": "edge-fw02",
+        "vendor": "juniper",
+        "issues": 0,
+        "detected": 0,
+        "false_positives": 0,
+        "missed": 0
+      },
+      {
+        "device": "mt-rb01",
+        "vendor": "mikrotik",
+        "issues": 2,
+        "detected": 2,
+        "false_positives": 0,
+        "missed": 0
+      }
+    ]
+  },
+  "trap": {
+    "cases": 34,
+    "positives": 17,
+    "found": 17,
+    "recall": 1.0,
+    "negatives": 17,
+    "false_alarms": 0,
+    "proven_rules": [
+      "NDC001",
+      "NDC002",
+      "NDC003",
+      "NDC004",
+      "NDC005",
+      "NDC006",
+      "NDC007",
+      "NDC008",
+      "NDC009",
+      "NDC010",
+      "NDJ001",
+      "NDJ002",
+      "NDJ003",
+      "NDJ004",
+      "NDM001",
+      "NDM002",
+      "NDM003"
+    ]
+  },
+  "drift": {
+    "added": 1,
+    "removed": 1,
+    "volatile_ignored": true,
+    "real_change_caught": true,
+    "ok": true
+  },
+  "rule_rows": [
+    {
+      "id": "NDC001",
+      "severity": "critical",
+      "vendors": [
+        "cisco-ios"
+      ]
+    },
+    {
+      "id": "NDC003",
+      "severity": "critical",
+      "vendors": [
+        "cisco-ios",
+        "arista-eos"
+      ]
+    },
+    {
+      "id": "NDJ001",
+      "severity": "critical",
+      "vendors": [
+        "juniper"
+      ]
+    },
+    {
+      "id": "NDJ003",
+      "severity": "critical",
+      "vendors": [
+        "juniper"
+      ]
+    },
+    {
+      "id": "NDM001",
+      "severity": "critical",
+      "vendors": [
+        "mikrotik"
+      ]
+    },
+    {
+      "id": "NDC002",
+      "severity": "high",
+      "vendors": [
+        "cisco-ios"
+      ]
+    },
+    {
+      "id": "NDC004",
+      "severity": "high",
+      "vendors": [
+        "cisco-ios",
+        "arista-eos"
+      ]
+    },
+    {
+      "id": "NDC005",
+      "severity": "high",
+      "vendors": [
+        "cisco-ios"
+      ]
+    },
+    {
+      "id": "NDJ002",
+      "severity": "high",
+      "vendors": [
+        "juniper"
+      ]
+    },
+    {
+      "id": "NDJ004",
+      "severity": "high",
+      "vendors": [
+        "juniper"
+      ]
+    },
+    {
+      "id": "NDM002",
+      "severity": "high",
+      "vendors": [
+        "mikrotik"
+      ]
+    },
+    {
+      "id": "NDC006",
+      "severity": "medium",
+      "vendors": [
+        "cisco-ios"
+      ]
+    },
+    {
+      "id": "NDC007",
+      "severity": "medium",
+      "vendors": [
+        "cisco-ios"
+      ]
+    },
+    {
+      "id": "NDC010",
+      "severity": "medium",
+      "vendors": [
+        "cisco-ios"
+      ]
+    },
+    {
+      "id": "NDM003",
+      "severity": "medium",
+      "vendors": [
+        "mikrotik"
+      ]
+    },
+    {
+      "id": "NDC008",
+      "severity": "low",
+      "vendors": [
+        "cisco-ios",
+        "arista-eos"
+      ]
+    },
+    {
+      "id": "NDC009",
+      "severity": "low",
+      "vendors": [
+        "cisco-ios",
+        "arista-eos"
+      ]
+    }
+  ]
+}

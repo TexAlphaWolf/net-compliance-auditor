@@ -1,0 +1,7 @@
+# The device account may log in with a password, and every command it runs just prints the running-config.
+PasswordAuthentication yes
+PermitRootLogin no
+
+Match User netops
+    ForceCommand cat /etc/netdevice/running-config
+    PasswordAuthentication yes

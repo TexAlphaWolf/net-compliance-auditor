@@ -1,0 +1,72 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "netdrift"
+version = "1.0.0"
+description = "Back up network device configs, diff them for drift, and check them against a compliance policy"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Tex" }]
+keywords = ["network", "configuration", "compliance", "drift", "backup", "cisco", "juniper", "arista", "mikrotik"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: System Administrators",
+    "Topic :: System :: Networking",
+    "Topic :: System :: Systems Administration",
+    "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = ["PyYAML>=6.0.2"]
+
+[project.optional-dependencies]
+collect = ["paramiko>=3.5.1"]
+measure = ["matplotlib>=3.9.2"]
+dev = [
+    "ruff>=0.8.4",
+    "mypy>=1.14.1",
+    "pytest>=8.3.4",
+    "pytest-cov>=6.0.0",
+    "types-PyYAML>=6.0.12",
+    "paramiko>=3.5.1",
+    "matplotlib>=3.9.2",
+]
+
+[project.scripts]
+netdrift = "netdrift.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/TexAlphaWolf/net-compliance-auditor"
+Source = "https://github.com/TexAlphaWolf/net-compliance-auditor"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/netdrift"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "RUF"]
+
+[tool.mypy]
+files = ["src"]
+python_version = "3.11"
+strict = true
+warn_unreachable = true
+
+[[tool.mypy.overrides]]
+module = ["paramiko.*", "matplotlib.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=netdrift --cov-report=term-missing --cov-fail-under=90"
+pythonpath = ["src", "tests"]
+
+[tool.coverage.run]
+branch = true
+omit = ["*/netdrift/collect.py"]

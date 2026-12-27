@@ -1,0 +1,12 @@
+{
+  "_comment": "Ground truth for the sample configs: the compliance issues deliberately present in each device. Clean devices have an empty list and test precision (netdrift must report nothing on them).",
+  "labels": {
+    "core-sw01": ["NDC001", "NDC002", "NDC003", "NDC010"],
+    "core-sw02": [],
+    "dist-rtr01": ["NDC003", "NDC009"],
+    "dist-rtr02": [],
+    "edge-fw01": ["NDJ001", "NDJ003"],
+    "edge-fw02": [],
+    "mt-rb01": ["NDM001", "NDM002"]
+  }
+}
